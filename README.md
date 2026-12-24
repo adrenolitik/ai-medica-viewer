@@ -3,6 +3,10 @@
 Локальный просмотрщик DICOM в браузере: теги метаданных, сравнение двух файлов,
 просмотр изображений и справочник тегов. Русский интерфейс, всё работает офлайн.
 
+**Онлайн-демо (GitHub Pages):** https://adrenolitik.github.io/ai-medica-viewer/
+
+![AI Medica Viewer](https://img.shields.io/badge/DICOM-viewer-2dd4bf) ![License](https://img.shields.io/badge/license-MIT-blue)
+
 > **Не является медицинским изделием.** Предоставляется «как есть», исключительно
 > в исследовательских и образовательных целях, без гарантий точности.
 
